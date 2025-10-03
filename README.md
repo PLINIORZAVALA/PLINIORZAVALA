@@ -8,11 +8,11 @@
 
 ## 👨‍💻 About Me
 
-- 🎓 Computer and Systems Engineer | Puebla, Mexico.
+- 🎓 Computer and Systems Engineer | International Academic Mobility (Perú, México) | Leadership Program (Cambridge, USA).
 - 💡 Passionate about backend, cloud automation, security, and data science.
 - 📊 +50 public repositories: APIs, automations, web/mobile, data engineering, and AI.
+- 🏅 Skilled in Linux, Scrum, Teamwork, Programming, Data Quality, Databases, Data Governance, AWS, Performance Metrics.
 - 🚀 Always learning, mentoring, and collaborating on new technologies.
-
 ---
 
 ## 🌐 Domain Summary
